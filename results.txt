@@ -1,0 +1,7 @@
+Number of players: 3
+Full-life wins: 1
+Games with no winner: 0
+Wins by player:
+Bot 1: 0
+Bot 2: 0
+Bot 3: 1

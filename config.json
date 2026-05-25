@@ -1,0 +1,25 @@
+{
+  "gameCount": 10000,
+  "players": [
+    {
+      "name": "Player 1",
+      "isComputer": true
+    },
+    {
+      "name": "Player 2",
+      "isComputer": true
+    },
+    {
+      "name": "Player 3",
+      "isComputer": true
+    },
+    {
+      "name": "Player 4",
+      "isComputer": true
+    },
+    {
+      "name": "Player 5",
+      "isComputer": true
+    }
+  ]
+}
